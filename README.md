@@ -1,2 +1,21 @@
-# cloudvfx
-Open-source video effects and editing toolkit in development. Early focus: a reproducible local effects engine, adjustable presets, preview, and export.
+# CloudVFX 0.1.1 — Source preview | 视觉特效源码预览版
+
+一个开发中的免费开源视频特效与剪辑工具，当前版本仅支持 Linux x86-64 上的本地命令行。
+
+## 下载源码
+
+[CloudVFX-0.1.1-source.zip](CloudVFX-0.1.1-source.zip) 包含 22 个原创源码、配置、文档和测试文件，按 MIT 许可发布。先下载并解压，进入 `CloudVFX-0.1.1`，阅读包内 README 和 SECURITY。完整解压包不包含第三方二进制、视频、模型或字体。
+
+源码 ZIP SHA-256：`26334922421cb7c22fd65571ab080ece76e8bb73ec2c8917f868986187510cc7`。
+
+## 当前功能
+
+- JSON 配置、几何绘制、文字、光效、转场；通过关键帧调整移动聚焦圈。
+- 静帧预览、静音 MP4 导出，参数输入边界校验及输入文件保护。
+- Linux CPU 环境：20 项单元/CLI 测试和全部示例导出均通过；聚焦两档各 90 帧、30 fps，重复导出一致。
+
+**早期源码预览，不是面向生产或任意视频文件的安全发行版。** 依赖存在已知安全项，必须先阅读 [安全边界](SECURITY.md)，仅在隔离环境处理可信、自制素材；不提供含第三方二进制的安装包。尚不具备 AI 特效逆向、自动跟踪、音频保留、可视化时间轴和跨平台 APP。
+
+[更新记录](CHANGELOG.md) · [第三方组件与署名](NOTICE.md) · [MIT 许可证](LICENSE)
+
+项目持续维护；第一阶段为源码预览，后续将逐步完善预设、交互、AI 助力与视频处理。欢迎提交实际可复现的问题，请勿上传私密素材。
