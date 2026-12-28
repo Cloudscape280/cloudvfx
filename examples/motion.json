@@ -1,0 +1,589 @@
+{
+  "name": "motion",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "scenes": [
+    {
+      "seconds": 4,
+      "background": "#05111d",
+      "glow": "#103a4a",
+      "grid": true,
+      "camera": {
+        "zoom": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1.065
+          ]
+        ],
+        "x": 0.5
+      },
+      "layers": [
+        {
+          "type": "ring",
+          "x": 0.7,
+          "y": 0.5,
+          "size": 0.364,
+          "color": "#6ef4db",
+          "opacity": 0.17,
+          "width": 0.0015
+        },
+        {
+          "type": "ring",
+          "x": 0.7,
+          "y": 0.5,
+          "size": 0.369,
+          "color": "#6ef4db",
+          "opacity": 0.1,
+          "width": 0.0015
+        },
+        {
+          "type": "lissajous",
+          "x": 0.7,
+          "y": 0.5,
+          "a": 2,
+          "b": 3,
+          "color": "#6ef4db",
+          "accent": "#ffb464",
+          "size": 0.26,
+          "phase": 45,
+          "progress": [
+            [
+              0,
+              0
+            ],
+            [
+              0.9,
+              1
+            ]
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "type": "ring",
+          "x": 0.078,
+          "y": 0.093,
+          "size": 0.015,
+          "color": "#6ef4db",
+          "opacity": 1,
+          "width": 0.0023
+        },
+        {
+          "type": "ring",
+          "x": 0.087,
+          "y": 0.093,
+          "size": 0.015,
+          "color": "#6ef4db",
+          "opacity": 1,
+          "width": 0.0023
+        },
+        {
+          "type": "text",
+          "text": "C L O U D S     /     M O T I O N     N O T E S",
+          "x": 0.116,
+          "y": 0.092,
+          "size": 0.018,
+          "color": "#b1c3d1",
+          "font": "mono",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "01   /   03",
+          "x": 0.93,
+          "y": 0.092,
+          "size": 0.022,
+          "color": "#6ef4db",
+          "font": "mono",
+          "align": "right"
+        },
+        {
+          "type": "text",
+          "text": "01     HARMONIC MOTION",
+          "x": 0.073,
+          "y": 0.3,
+          "size": 0.021,
+          "color": "#6ef4db",
+          "font": "mono",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "Phase",
+          "x": 0.067,
+          "y": [
+            [
+              0,
+              0.437
+            ],
+            [
+              0.23,
+              0.41
+            ]
+          ],
+          "size": 0.139,
+          "color": "#F2F5F7",
+          "font": "serif",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "Two waves, one line.",
+          "x": 0.073,
+          "y": 0.523,
+          "size": 0.032,
+          "color": "#b1c3d1",
+          "font": "sans",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "x = sin(2t + π/4)",
+          "x": 0.073,
+          "y": 0.606,
+          "size": 0.029,
+          "color": "#6ef4db",
+          "font": "mono",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "y = sin(3t)",
+          "x": 0.073,
+          "y": 0.659,
+          "size": 0.029,
+          "color": "#6ef4db",
+          "font": "mono",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "FIG.  01     /     2 : 3",
+          "x": 0.073,
+          "y": 0.91,
+          "size": 0.022,
+          "color": "#b1c3d1",
+          "font": "mono",
+          "align": "left"
+        },
+        {
+          "type": "path",
+          "x": 0.7,
+          "y": 0.91,
+          "size": 0.35,
+          "points": [
+            [
+              -1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "width": 0.0014,
+          "color": "#6ef4db",
+          "accent": "#ffb464"
+        }
+      ]
+    },
+    {
+      "seconds": 4,
+      "background": "#0c0c20",
+      "glow": "#282148",
+      "grid": true,
+      "camera": {
+        "zoom": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1.065
+          ]
+        ],
+        "x": 0.5
+      },
+      "layers": [
+        {
+          "type": "ring",
+          "x": 0.7,
+          "y": 0.5,
+          "size": 0.364,
+          "color": "#76dcff",
+          "opacity": 0.17,
+          "width": 0.0015
+        },
+        {
+          "type": "ring",
+          "x": 0.7,
+          "y": 0.5,
+          "size": 0.369,
+          "color": "#76dcff",
+          "opacity": 0.1,
+          "width": 0.0015
+        },
+        {
+          "type": "knot",
+          "x": 0.7,
+          "y": 0.5,
+          "a": 2,
+          "b": 3,
+          "color": "#76dcff",
+          "accent": "#ff75ad",
+          "size": 0.343,
+          "spin": [
+            [
+              0,
+              -40
+            ],
+            [
+              1,
+              130
+            ]
+          ],
+          "progress": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "type": "ring",
+          "x": 0.078,
+          "y": 0.093,
+          "size": 0.015,
+          "color": "#76dcff",
+          "opacity": 1,
+          "width": 0.0023
+        },
+        {
+          "type": "ring",
+          "x": 0.087,
+          "y": 0.093,
+          "size": 0.015,
+          "color": "#76dcff",
+          "opacity": 1,
+          "width": 0.0023
+        },
+        {
+          "type": "text",
+          "text": "C L O U D S     /     M O T I O N     N O T E S",
+          "x": 0.116,
+          "y": 0.092,
+          "size": 0.018,
+          "color": "#b1c3d1",
+          "font": "mono",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "02   /   03",
+          "x": 0.93,
+          "y": 0.092,
+          "size": 0.022,
+          "color": "#76dcff",
+          "font": "mono",
+          "align": "right"
+        },
+        {
+          "type": "text",
+          "text": "02     TORUS KNOT",
+          "x": 0.073,
+          "y": 0.3,
+          "size": 0.021,
+          "color": "#76dcff",
+          "font": "mono",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "Orbit",
+          "x": 0.067,
+          "y": [
+            [
+              0,
+              0.437
+            ],
+            [
+              0.23,
+              0.41
+            ]
+          ],
+          "size": 0.139,
+          "color": "#F2F5F7",
+          "font": "serif",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "A curve in three dimensions.",
+          "x": 0.073,
+          "y": 0.523,
+          "size": 0.032,
+          "color": "#b1c3d1",
+          "font": "sans",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "R = .68 + .31 cos(3t)",
+          "x": 0.073,
+          "y": 0.606,
+          "size": 0.029,
+          "color": "#76dcff",
+          "font": "mono",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "z = .31 sin(3t)",
+          "x": 0.073,
+          "y": 0.659,
+          "size": 0.029,
+          "color": "#76dcff",
+          "font": "mono",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "FIG.  02     /     2 : 3",
+          "x": 0.073,
+          "y": 0.91,
+          "size": 0.022,
+          "color": "#b1c3d1",
+          "font": "mono",
+          "align": "left"
+        },
+        {
+          "type": "path",
+          "x": 0.7,
+          "y": 0.91,
+          "size": 0.35,
+          "points": [
+            [
+              -1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "width": 0.0014,
+          "color": "#76dcff",
+          "accent": "#ff75ad"
+        }
+      ],
+      "transition": {
+        "type": "portal",
+        "seconds": 0.8
+      }
+    },
+    {
+      "seconds": 4,
+      "background": "#170e1a",
+      "glow": "#47212d",
+      "grid": true,
+      "camera": {
+        "zoom": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1.065
+          ]
+        ],
+        "x": 0.5
+      },
+      "layers": [
+        {
+          "type": "ring",
+          "x": 0.7,
+          "y": 0.5,
+          "size": 0.364,
+          "color": "#ffad85",
+          "opacity": 0.17,
+          "width": 0.0015
+        },
+        {
+          "type": "ring",
+          "x": 0.7,
+          "y": 0.5,
+          "size": 0.369,
+          "color": "#ffad85",
+          "opacity": 0.1,
+          "width": 0.0015
+        },
+        {
+          "type": "lissajous",
+          "x": 0.7,
+          "y": 0.5,
+          "a": 5,
+          "b": 4,
+          "color": "#ffad85",
+          "accent": "#ffe29e",
+          "size": 0.26,
+          "phase": 90,
+          "progress": [
+            [
+              0,
+              0
+            ],
+            [
+              0.9,
+              1
+            ]
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "type": "ring",
+          "x": 0.078,
+          "y": 0.093,
+          "size": 0.015,
+          "color": "#ffad85",
+          "opacity": 1,
+          "width": 0.0023
+        },
+        {
+          "type": "ring",
+          "x": 0.087,
+          "y": 0.093,
+          "size": 0.015,
+          "color": "#ffad85",
+          "opacity": 1,
+          "width": 0.0023
+        },
+        {
+          "type": "text",
+          "text": "C L O U D S     /     M O T I O N     N O T E S",
+          "x": 0.116,
+          "y": 0.092,
+          "size": 0.018,
+          "color": "#b1c3d1",
+          "font": "mono",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "03   /   03",
+          "x": 0.93,
+          "y": 0.092,
+          "size": 0.022,
+          "color": "#ffad85",
+          "font": "mono",
+          "align": "right"
+        },
+        {
+          "type": "text",
+          "text": "03     HARMONIC MOTION",
+          "x": 0.073,
+          "y": 0.3,
+          "size": 0.021,
+          "color": "#ffad85",
+          "font": "mono",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "Ratio",
+          "x": 0.067,
+          "y": [
+            [
+              0,
+              0.437
+            ],
+            [
+              0.23,
+              0.41
+            ]
+          ],
+          "size": 0.139,
+          "color": "#F2F5F7",
+          "font": "serif",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "Change the frequencies.",
+          "x": 0.073,
+          "y": 0.523,
+          "size": 0.032,
+          "color": "#b1c3d1",
+          "font": "sans",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "x = sin(5t + π/2)",
+          "x": 0.073,
+          "y": 0.606,
+          "size": 0.029,
+          "color": "#ffad85",
+          "font": "mono",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "y = sin(4t)",
+          "x": 0.073,
+          "y": 0.659,
+          "size": 0.029,
+          "color": "#ffad85",
+          "font": "mono",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "text": "FIG.  03     /     5 : 4",
+          "x": 0.073,
+          "y": 0.91,
+          "size": 0.022,
+          "color": "#b1c3d1",
+          "font": "mono",
+          "align": "left"
+        },
+        {
+          "type": "path",
+          "x": 0.7,
+          "y": 0.91,
+          "size": 0.35,
+          "points": [
+            [
+              -1,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "width": 0.0014,
+          "color": "#ffad85",
+          "accent": "#ffe29e"
+        }
+      ],
+      "transition": {
+        "type": "sweep",
+        "seconds": 0.8
+      }
+    }
+  ]
+}

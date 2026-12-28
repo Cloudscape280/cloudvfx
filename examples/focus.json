@@ -1,0 +1,35 @@
+{
+  "name": "focus",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "scenes": [{
+    "seconds": 3,
+    "video": "plate.mp4",
+    "offset_frames": 10,
+    "labels": [
+      {
+        "type": "focus",
+        "x": [[0, 0.38], [0.5, 0.63], [1, 0.46]],
+        "size": 0.153,
+        "opacity": [[0, 0], [0.2, 0.8], [0.8, 0.8], [1, 0]],
+        "feather": 0.068
+      },
+      {
+        "type": "ring",
+        "x": [[0, 0.38], [0.5, 0.63], [1, 0.46]],
+        "size": 0.153,
+        "opacity": [[0, 0], [0.2, 0.8], [0.8, 0.8], [1, 0]],
+        "color": "#ade4f6"
+      },
+      {
+        "type": "text", "text": "Depth",
+        "font": "serif", "align": "center", "size": 0.122, "y": 0.18
+      },
+      {
+        "type": "text", "text": "Follow the crossing.",
+        "align": "center", "size": 0.042, "y": 0.82, "color": "#ade4f6"
+      }
+    ]
+  }]
+}

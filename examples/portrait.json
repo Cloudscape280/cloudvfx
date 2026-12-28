@@ -1,0 +1,174 @@
+{
+  "name": "portrait",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "scenes": [
+    {
+      "seconds": 3.5,
+      "video": "plate.mp4",
+      "camera": {
+        "zoom": [
+          [
+            0,
+            1
+          ],
+          [
+            0.6,
+            1.1
+          ],
+          [
+            1,
+            1.22
+          ]
+        ],
+        "roll": [
+          [
+            0,
+            -4
+          ],
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      "labels": [
+        {
+          "type": "text",
+          "text": "C L O U D S    /    0 1",
+          "x": 0.5,
+          "y": 0.093,
+          "size": 0.03,
+          "color": "#91edd5",
+          "font": "mono",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "环面上的结",
+          "x": 0.5,
+          "y": 0.172,
+          "size": 0.104,
+          "color": "#fcf8f4",
+          "font": "cjk",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "T O R U S     K N O T",
+          "x": 0.5,
+          "y": 0.241,
+          "size": 0.027,
+          "color": "#acc8d4",
+          "font": "mono",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "绕主轴三圈，沿截面转五周",
+          "x": 0.5,
+          "y": 0.827,
+          "size": 0.048,
+          "color": "#f0f4f7",
+          "font": "cjk",
+          "align": "center",
+          "opacity": [
+            [
+              0,
+              0
+            ],
+            [
+              0.2,
+              1
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "( 3, 5 )",
+          "x": 0.5,
+          "y": 0.895,
+          "size": 0.036,
+          "color": "#91edd5",
+          "font": "mono",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "seconds": 3,
+      "transition": {
+        "type": "mix",
+        "seconds": 0.6
+      },
+      "background": "#10111F",
+      "glow": "#2e284d",
+      "grid": true,
+      "layers": [
+        {
+          "type": "lissajous",
+          "x": 0.5,
+          "y": 0.504,
+          "size": 0.34,
+          "a": 3,
+          "b": 5,
+          "phase": 45,
+          "color": "#e9b0ff"
+        }
+      ],
+      "labels": [
+        {
+          "type": "text",
+          "text": "C L O U D S    /    0 2",
+          "x": 0.5,
+          "y": 0.093,
+          "size": 0.03,
+          "color": "#e9b0ff",
+          "font": "mono",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "平面上的线",
+          "x": 0.5,
+          "y": 0.172,
+          "size": 0.104,
+          "color": "#fcf8f4",
+          "font": "cjk",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "L I S S A J O U S",
+          "x": 0.5,
+          "y": 0.241,
+          "size": 0.027,
+          "color": "#acc8d4",
+          "font": "mono",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "相同频率比，不同的曲线",
+          "x": 0.5,
+          "y": 0.827,
+          "size": 0.048,
+          "color": "#f0f4f7",
+          "font": "cjk",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "3   :   5",
+          "x": 0.5,
+          "y": 0.895,
+          "size": 0.036,
+          "color": "#e9b0ff",
+          "font": "mono",
+          "align": "center"
+        }
+      ]
+    }
+  ]
+}

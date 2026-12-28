@@ -1,0 +1,36 @@
+{
+  "name": "plate",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "scenes": [
+    {
+      "seconds": 3.5,
+      "background": "#081522",
+      "glow": "#163B48",
+      "grid": true,
+      "layers": [
+        {
+          "type": "knot",
+          "x": 0.5,
+          "y": 0.505,
+          "size": 0.358,
+          "a": 3,
+          "b": 5,
+          "color": "#9CECC9",
+          "accent": "#46a0ff",
+          "spin": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              140
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
